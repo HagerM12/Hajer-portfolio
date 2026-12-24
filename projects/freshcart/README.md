@@ -27,11 +27,11 @@ Revenue and profit refer to delivered orders only. The figures come from the exi
 
 ## Selected aggregate charts
 
-![Monthly revenue and profit](https://raw.githubusercontent.com/HagerM12/freshcart-data-analytics/main/Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/01_monthly_trend.png)
+![Monthly revenue and profit](https://raw.githubusercontent.com/HagerM12/freshcart-data-analytics/main/03_Python_Analysis/Python_Analysis_Results/01_monthly_trend.png)
 
-![Category profit margin](https://raw.githubusercontent.com/HagerM12/freshcart-data-analytics/main/Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/02_category_margin.png)
+![Category profit margin](https://raw.githubusercontent.com/HagerM12/freshcart-data-analytics/main/03_Python_Analysis/Python_Analysis_Results/02_category_margin.png)
 
-![Cancellation by city](https://raw.githubusercontent.com/HagerM12/freshcart-data-analytics/main/Batch011_HajerMohammedBabiker_Project01_FreshCart/03_Python_Analysis/Python_Analysis_Results/03_city_cancellation.png)
+![Cancellation by city](https://raw.githubusercontent.com/HagerM12/freshcart-data-analytics/main/03_Python_Analysis/Python_Analysis_Results/03_city_cancellation.png)
 
 ## Materials
 
