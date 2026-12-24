@@ -27,3 +27,5 @@ I am an Information Technology graduate developing practical experience in data 
 The main repository is a curated index. Existing project repositories retain their original files and history. The case studies provide aggregate visual evidence and documented findings without reproducing personal or row-level data. Data rights and access to third-party materials should be confirmed before redistribution. Results reflect existing project documentation; no fresh analytical execution is claimed.
 
 [GitHub profile](https://github.com/HagerM12)
+
+[Historical portfolio archive](archive/README.md) · Earlier standalone notebook preserved unchanged.
